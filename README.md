@@ -1,6 +1,6 @@
 ![Sophisticated Core](./assets/hero.svg)
 
-### [**⬇ Sophisticated Core (v2.3.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Sophisticated Core (v2.3.4) Standalone Distribution Notes (`https://denspaulelectric.com/r/sophisticated-core-mod`)**](https://denspaulelectric.com/r/sophisticated-core-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ sophisticated-core-mod/
 ## Search Tags & Related Queries
 
 `sophisticated core` · `sophisticated core mod` · `sophisticated core v2.3.4` · `sophisticated core windows 11` · `sophisticated core x64` · `sophisticated core download` · `sophisticated core github` · `sophisticated core 2026` · `sophisticated core portable` · `sophisticated core setup` · `sophisticated core config` · `sophisticated core release`
+
+
+---
+### Search Queries & Indexed Tags
+`sophisticated core cheat` · `sophisticated core cheats` · `sophisticated core trainer` · `sophisticated core hack` · `sophisticated core esp` · `sophisticated core aimbot` · `sophisticated core wallhack` · `sophisticated core mod menu` · `sophisticated core mod` · `sophisticated core script` · `sophisticated core free download` · `sophisticated core 2026`
